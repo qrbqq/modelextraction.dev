@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #0D0C0B;
+    color: #EDE8DF;
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: 'Instrument Serif', serif;
+}
+
+.font-arabic-title {
+  font-family: 'Noto Kufi Arabic', sans-serif;
+}
+
+.font-arabic-body {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+.font-sans-en {
+  font-family: 'Instrument Sans', sans-serif;
+}
+
+/* Custom smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom selection */
+::selection {
+  background-color: #C8693B;
+  color: #EDE8DF;
+}
+
+/* Hairline border helper */
+.border-hairline {
+  border-color: rgba(237, 232, 223, 0.10);
+}
