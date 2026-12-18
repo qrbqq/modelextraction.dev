@@ -1,0 +1,6 @@
+{
+  "name": "Model Extraction",
+  "description": "دراسة متقدمة وتفاعلية حول عملية استخراج النماذج وبناء النماذج المقلدة في الذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
